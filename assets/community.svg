@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="199" viewBox="0 0 1000 199" role="img">
+<title>50K+ Instagram followers. Google Student Ambassador and AI Developer Relations Lead. 500+ students upskilled through AI workshops.</title>
+<defs><linearGradient id="beam"><stop stop-color="#ff574d" stop-opacity="0"/><stop offset=".5" stop-color="#ff574d"/><stop offset="1" stop-color="#ff574d" stop-opacity="0"/></linearGradient><clipPath id="window"><rect x="38" y="72" width="920" height="76"/></clipPath></defs>
+<style>
+  text{fill:#fff0db;font-family:Arial,sans-serif}.caption{fill:#e7d7c3;font-size:25px}.stat{font-size:79px;font-weight:900;font-style:italic;letter-spacing:-4px}.intro{font:700 22px Arial,sans-serif;fill:#ffe2cd}
+  .digits{animation:rolling 6.5s cubic-bezier(.15,.7,.2,1) infinite}.second{animation-delay:-.18s}.beam{animation:sweep 6.5s ease-out infinite}
+  @keyframes rolling{0%,18%,100%{transform:translateY(0);opacity:1}7%{transform:translateY(-5px);opacity:.9}}
+  @keyframes sweep{0%{transform:translateX(-240px);opacity:0}8%{opacity:1}28%,100%{transform:translateX(990px);opacity:0}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1000" height="199" rx="13" fill="#211b19"/><rect x="1" y="1" width="998" height="197" rx="12" fill="none" stroke="#67423a"/>
+<path d="M499 20v160M40 70h411m88 0h410" stroke="#6a4940"/>
+<text class="intro" x="42" y="49" style="letter-spacing:1.7px">SELF-MASTERY</text>
+<text class="intro" x="600" y="35">Google Student Ambassador</text>
+<text x="600" y="58" style="fill:#f3bfa5;font-size:19px">AI Developer Relations Lead</text>
+<g transform="translate(544 18) scale(1.62)">
+  <circle cx="11" cy="11" r="13" fill="white"/>
+  <g transform="translate(1 1) scale(.83)">
+    <path fill="#4285F4" d="M23.8 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.6a5.6 5.6 0 0 1-2.5 3.7v3h4c2.4-2.1 3.7-5.2 3.7-8.8z"/>
+    <path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-4-3A7.2 7.2 0 0 1 5.2 14h-4v3.1A12 12 0 0 0 12 24z"/>
+    <path fill="#FBBC05" d="M5.2 14a7 7 0 0 1 0-4V6.9h-4a12 12 0 0 0 0 10.2z"/>
+    <path fill="#EA4335" d="M12 4.8c1.8 0 3.4.6 4.7 1.8l3.5-3.5A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.2 6.9l4 3.1A7.2 7.2 0 0 1 12 4.8z"/>
+  </g>
+</g>
+<g clip-path="url(#window)"><text class="stat digits" x="42" y="139">50K+</text><text class="stat digits second" x="540" y="139">500+</text></g>
+<text class="caption" x="43" y="175">Instagram followers</text><text class="caption" x="540" y="175">students upskilled through AI workshops</text>
+<rect class="beam" x="10" y="191" width="180" height="3" fill="url(#beam)"/>
+</svg>

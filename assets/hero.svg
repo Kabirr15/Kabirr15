@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="362" viewBox="0 0 1000 362" role="img">
+<title>Kabir. Software Engineer and Full Stack Developer. Formula 4 pit lane marshal.</title>
+<defs>
+  <linearGradient id="grass" x2="1" y2="1"><stop stop-color="#2b5030"/><stop offset="1" stop-color="#14281b"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#0c1110" stop-opacity=".98"/><stop offset=".5" stop-color="#111815" stop-opacity=".92"/><stop offset=".69" stop-color="#111815" stop-opacity="0"/></linearGradient>
+  <linearGradient id="paint"><stop stop-color="#7c0a16"/><stop offset=".26" stop-color="#d30e21"/><stop offset=".5" stop-color="#ff6254"/><stop offset=".59" stop-color="#ef2331"/><stop offset="1" stop-color="#a00820"/></linearGradient>
+  <pattern id="tyre" width="6" height="8" patternUnits="userSpaceOnUse"><rect width="6" height="8" fill="#121617"/><path d="M2 0v8" stroke="#343839"/></pattern>
+  <pattern id="mow" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(36)"><rect width="30" height="60" fill="#b8dc82" opacity=".1"/></pattern>
+  <pattern id="checker" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0h8v8H0zM8 8h8v8H8z" fill="#ece7d8"/></pattern>
+  <clipPath id="frame"><rect width="1000" height="362" rx="13"/></clipPath>
+</defs>
+<style>
+  text{font-family:Arial,sans-serif;fill:#fff3e1}
+  .label{font-family:monospace;letter-spacing:2.2px}
+  .kerb{animation:track .24s linear infinite}
+  .air{animation:air .17s linear infinite}
+  .ride{animation:surge .52s ease-in-out infinite;transform-origin:center}
+  .sparks{animation:trail .66s ease-out infinite;opacity:.7}
+  .sparks.late{animation-delay:-.29s}
+  @keyframes track{to{stroke-dashoffset:52}}
+  @keyframes air{to{stroke-dashoffset:180}}
+  @keyframes surge{35%{transform:translateY(-15px) rotate(1deg)}}
+  @keyframes trail{0%{transform:translate(0,0);opacity:.8}75%,100%{transform:translate(-41px,30px);opacity:0}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="1000" height="362" fill="url(#grass)"/>
+  <rect width="1000" height="362" fill="url(#mow)"/>
+  <path d="M357 401 873 12Q924-28 995-61H1300V49L899 402Z" fill="#171919"/>
+  <g fill="none">
+    <path d="M357 401 873 12Q924-28 995-61M899 402l401-353" stroke="#ede3cd" stroke-width="16"/>
+    <path class="kerb" d="M357 401 873 12Q924-28 995-61M899 402l401-353" stroke="#e23238" stroke-width="16" stroke-dasharray="26 26"/>
+    <path d="M410 413 898 42Q960 -4 1030-33m-176 430L1220 77" stroke="#d9d3c2" stroke-width="3" opacity=".6"/>
+    <path d="M560 402 1085 5M633 411 1130 30" stroke="#454647" stroke-width="5" opacity=".28"/>
+    <path class="air" d="M533 348 858 102M511 408 798 192M649 385 990 127M677 385 985 154M634 341 895 144M795 380l261-216M767 373l306-245M552 281 864 45" stroke="#fff2de" stroke-width="2.5" stroke-dasharray="39 141" opacity=".52"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path class="sparks" d="M678 244l-13 8m24-3-18 17m7-4-22 10m10 1-10 12m34-30-8 10" stroke="#ffae57" stroke-width="2.4"/>
+    <path class="sparks late" d="M678 248l-9 5m13 5-12 7m6 6-20 15m2-24-17 9m46-14-6 8" stroke="#ffdf9b" stroke-width="1.9"/>
+  </g>
+  <g transform="translate(750 179) rotate(53)"><g class="ride">
+<ellipse cy="10" rx="78" ry="155" fill="#060707" opacity=".7"/>
+<!-- Wishbones, independent wheels and wing flaps viewed from above. -->
+<g stroke="#949b9c" stroke-width="4" fill="none"><path d="m-54-70 43 24-40-8m102-16L11-46l40-8m-101 135 36-24-34 7m84 17L14 57l33 7"/></g>
+<rect x="-66" y="-89" width="27" height="45" rx="8" fill="url(#tyre)" stroke="#0a0c0c" stroke-width="2"/><rect x="39" y="-89" width="27" height="45" rx="8" fill="url(#tyre)" stroke="#0a0c0c" stroke-width="2"/><rect x="-69" y="62" width="30" height="45" rx="8" fill="url(#tyre)" stroke="#0a0c0c" stroke-width="2"/><rect x="39" y="62" width="30" height="45" rx="8" fill="url(#tyre)" stroke="#0a0c0c" stroke-width="2"/>
+<path d="m-61-111 47-6 14 7 14-7 47 6-1 20-48-6H-12l-48 6z" fill="#f63540" stroke="#4b0b12" stroke-width="3"/>
+<path d="m-57-103 43-5m28 0 43 5" stroke="#ffe5c8" stroke-width="4"/>
+<path d="m-6-118 12 0 9 75 23 23 7 38-18 36-9 39h-36l-9-39-18-36 7-38 23-23z" fill="url(#paint)" stroke="#6c0813" stroke-width="3"/>
+<path d="m-31-15-8 33 13 23-2-38zm62 0 8 33-13 23 2-38z" fill="#6a111c"/>
+<ellipse cy="-15" rx="16" ry="25" fill="#191617" stroke="#b91b31" stroke-width="4"/><ellipse cy="-13" rx="9" ry="12" fill="#ffc354"/><path d="M-9-16q9-5 18 0v4H-9z" fill="#202424"/>
+<path d="M0-45v20m-14 4Q0-40 14-21" fill="none" stroke="#ffe4db" stroke-width="4"/>
+<text x="0" y="43" text-anchor="middle" style="fill:#ffeee6;font:bold italic 27px Arial">15</text>
+<path d="m-41 88 82 0 3 16-88 0z" fill="#331417" stroke="#ef5b5c" stroke-width="3"/><path d="M-39 97h78" stroke="#f33b42" stroke-width="3"/>
+</g></g>
+
+  <rect width="1000" height="362" fill="url(#shade)"/>
+  <path d="M40 61h298M40 310h314" stroke="#646b62"/>
+  <rect x="41" y="29" width="10" height="10" rx="2" fill="#ff3e48"/>
+  <text class="label" x="65" y="39" font-size="17">DRIVER PROFILE / 15</text>
+  <g transform="translate(45 98) skewX(-11)" fill="#fff3e1" fill-rule="evenodd">
+    <path d="M0 0h22v33L53 0h29L43 40l43 49H57L22 49v40H0z"/>
+    <path d="M111 0h31l38 89h-25l-8-21h-40l-8 21H75zM114 50h26l-13-34z" transform="translate(11)"/>
+    <path d="M196 0h54q26 0 26 23 0 13-11 20 16 6 16 21 0 25-28 25h-57zm23 18v17h27q9 0 9-9t-9-8zm0 34v19h31q9 0 9-10t-9-9z" transform="translate(7)"/>
+    <path d="M297 0h23v89h-23z" transform="translate(4)"/>
+    <path d="M337 0h52q30 0 30 28 0 19-19 26l23 35h-27l-21-31h-15v31h-23zm23 18v22h24q12 0 12-11t-12-11z" transform="translate(3)"/>
+  </g>
+  <path d="m42 211 100 0m8 0h16m8 0h8" stroke="#ff4047" stroke-width="5"/>
+  <text x="40" y="259" font-weight="700" font-size="36">Software Engineer</text>
+  <text x="41" y="291" font-size="26" style="fill:#e0d9c9">Full Stack Developer</text>
+  <rect x="41" y="330" width="33" height="16" fill="url(#checker)"/>
+  <text class="label" x="86" y="343" font-size="16">FORMULA 4 PIT LANE MARSHAL</text>
+</g>
+</svg>
