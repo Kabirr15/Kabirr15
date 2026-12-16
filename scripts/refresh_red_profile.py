@@ -22,12 +22,12 @@ API = "https://api.github.com"
 MONO = "'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace"
 DARK = {
     "bg": "#160c0e", "edge": "#382025", "ink": "#f8e9e6", "sub": "#bd9698",
-    "red": "#ef2939", "grid": "#241215", "low": "#462127",
+    "red": "#ef2939", "grid": "#241215", "low": "#462127", "streak": "#ff6670",
     "shades": ("#271316", "#542026", "#83262e", "#bc303c", "#f34a56"),
 }
 LIGHT = {
     "bg": "#fbf2eb", "edge": "#ecd9d1", "ink": "#312020", "sub": "#795454",
-    "red": "#d61b2a", "grid": "#efdfda", "low": "#eececb",
+    "red": "#d61b2a", "grid": "#efdfda", "low": "#eececb", "streak": "#b8192d",
     "shades": ("#f0dfdb", "#edb3ae", "#e47a7d", "#ca3b46", "#a91b2a"),
 }
 
@@ -296,9 +296,8 @@ def streak_card(theme, width, days, compact):
         pieces.append(rect(x, y, size, size, theme["shades"][0], radius))
         if count:
             style = f'class="week" style="--delay:{week*21+weekday*10}ms"'
-            if day in streak:
-                style += f' stroke="{theme["ink"]}" stroke-opacity=".7" stroke-width=".8"'
-            pieces.append(rect(x, y, size, size, theme["shades"][level], radius, style))
+            color = theme["streak"] if day in streak else theme["shades"][level]
+            pieces.append(rect(x, y, size, size, color, radius, style))
     height = 193 if compact else 241
     y = height-25
     suffix = "day" if len(streak) == 1 else "days"
