@@ -2,7 +2,7 @@
   <source media="(max-width: 580px) and (prefers-color-scheme: dark)" srcset="assets/red-profile/hero-compact-dark.svg">
   <source media="(max-width: 580px)" srcset="assets/red-profile/hero-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/red-profile/hero-dark.svg">
-  <img alt="Kabir · Software Engineer and Full Stack Developer. Red 84 × 84 square portrait of Kabir wearing glasses and holding a microphone." src="assets/red-profile/hero-light.svg" width="100%">
+  <img alt="Kabir · Software Engineer and Full Stack Developer. Red 104 × 104 square portrait of Kabir wearing glasses and holding a microphone." src="assets/red-profile/hero-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -24,13 +24,13 @@
   <source media="(max-width: 580px) and (prefers-color-scheme: dark)" srcset="assets/red-profile/stats-compact-dark.svg">
   <source media="(max-width: 580px)" srcset="assets/red-profile/stats-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/red-profile/stats-dark.svg">
-  <img alt="GitHub stats, sample data: 326 commits, 42 pull requests, 18 issues, 27 stars, 23 repos." src="assets/red-profile/stats-light.svg" width="49%">
+  <img alt="Automatically refreshed public GitHub statistics: commits, pull requests, issues, stars, and repositories." src="assets/red-profile/stats-light.svg" width="49%">
 </picture>
 <picture>
   <source media="(max-width: 580px) and (prefers-color-scheme: dark)" srcset="assets/red-profile/languages-compact-dark.svg">
   <source media="(max-width: 580px)" srcset="assets/red-profile/languages-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/red-profile/languages-dark.svg">
-  <img alt="Languages, sample data: TypeScript 39%, Python 25%, JavaScript 16%, Java 12%, other 8%." src="assets/red-profile/languages-light.svg" width="49%">
+  <img alt="Automatically refreshed language shares for public source repositories." src="assets/red-profile/languages-light.svg" width="49%">
 </picture>
 </p>
 
@@ -38,7 +38,7 @@
   <source media="(max-width: 580px) and (prefers-color-scheme: dark)" srcset="assets/red-profile/streak-compact-dark.svg">
   <source media="(max-width: 580px)" srcset="assets/red-profile/streak-compact-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/red-profile/streak-dark.svg">
-  <img alt="Sample GitHub contribution calendar. Longest streak: 18 days." src="assets/red-profile/streak-light.svg" width="100%">
+  <img alt="Automatically refreshed GitHub contribution calendar and longest streak over the last 365 days." src="assets/red-profile/streak-light.svg" width="100%">
 </picture>
 
 <picture>
