@@ -12,7 +12,7 @@ import math
 import os
 from pathlib import Path
 import re
-from time import sleep
+from time import sleep, time
 from urllib.error import HTTPError, URLError
 from urllib.parse import quote, urlencode
 from urllib.request import Request, urlopen
@@ -46,6 +46,23 @@ WEEK = (
 )
 
 
+def rate_limit_delay(error, attempt):
+    if error.code not in (403, 429):
+        return None
+    retry_after = error.headers.get("Retry-After", "")
+    if retry_after.isdecimal():
+        return int(retry_after) + 1
+    if error.headers.get("X-RateLimit-Remaining") == "0":
+        reset = error.headers.get("X-RateLimit-Reset", "")
+        if reset.isdecimal():
+            return max(1, int(reset) - int(time()) + 1)
+        return 60 * 2**attempt
+    details = error.read(2048).decode("utf-8", errors="replace").lower()
+    if error.code == 429 or "rate limit" in details or "rate limit" in str(error.reason).lower():
+        return 60 * 2**attempt
+    return None
+
+
 def read_url(url, authenticated=True):
     headers = {"User-Agent": "github-profile-card-refresh"}
     token = os.environ.get("GH_TOKEN")
@@ -55,25 +72,31 @@ def read_url(url, authenticated=True):
             headers["Authorization"] = "Bearer " + token
 
     for attempt in range(3):
+        delay = 2 ** attempt
         try:
             with urlopen(Request(url, headers=headers), timeout=20) as response:
                 return response.read().decode("utf-8")
         except HTTPError as error:
-            if error.code in (403, 404) and "Authorization" in headers:
+            limit_delay = rate_limit_delay(error, attempt)
+            if limit_delay is not None:
+                if limit_delay > 120 or attempt == 2:
+                    raise
+                delay = limit_delay
+            elif error.code in (403, 404) and "Authorization" in headers:
                 return read_url(url, authenticated=False)
-            if error.code not in (429, 500, 502, 503, 504) or attempt == 2:
+            elif error.code not in (500, 502, 503, 504) or attempt == 2:
                 raise
         except URLError:
             if attempt == 2:
                 raise
-        sleep(2 ** attempt)
+        sleep(delay)
 
 
-def read_json(endpoint, params=None, authenticated=True):
+def read_json(endpoint, params=None):
     url = API + endpoint
     if params:
         url += "?" + urlencode(params)
-    return json.loads(read_url(url, authenticated=authenticated))
+    return json.loads(read_url(url))
 
 
 def public_repos(owner):
@@ -91,7 +114,7 @@ def public_repos(owner):
 
 
 def search_count(kind, query):
-    result = read_json(f"/search/{kind}", {"q": query, "per_page": 1}, authenticated=False)
+    result = read_json(f"/search/{kind}", {"q": query, "per_page": 1})
     if result["incomplete_results"]:
         raise ValueError(f"GitHub did not finish the {kind} search")
     return result["total_count"]
